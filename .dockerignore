@@ -1,0 +1,11 @@
+.git
+.github
+.next
+node_modules
+coverage
+*.md
+.env
+.env*.local
+.DS_Store
+Thumbs.db
+tsconfig.tsbuildinfo
